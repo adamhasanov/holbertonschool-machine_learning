@@ -6,3 +6,4 @@
 - 2-listmorefiles: displays the current directory contents, including hidden files, in a long format.
 - 3-back: changes the working directory to the previous one.
 - 4-lists: lists all files, including hidden ones, of the current directory, its parent and /boot, in long format.
+- 5-cp_html: copies all .html files of the current directory to its parent, only if they are missing there or newer.
